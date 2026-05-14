@@ -1,4 +1,4 @@
-### Hi, I'm Ziad 👋
+### Hi, I'm Ziad 
 
 I build practical web apps and AI/ML tools that turn ideas into shipped products.
 
